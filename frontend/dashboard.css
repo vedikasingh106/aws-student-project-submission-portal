@@ -1,0 +1,85 @@
+body.dashboard {
+  display: block;
+  min-height: 100vh;
+}
+
+.topbar {
+  background: #1f3a5f;
+  color: white;
+  padding: 14px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar h1 {
+  color: white;
+  margin: 0;
+  font-size: 20px;
+}
+
+.topbar button {
+  width: auto;
+  margin: 0 0 0 12px;
+  padding: 8px 16px;
+  background: #e5484d;
+}
+
+.content {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.content h2 {
+  text-align: left;
+  color: #1f3a5f;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+  margin: 0 0 6px 0;
+  color: #1f3a5f;
+}
+
+.card p {
+  margin: 4px 0;
+  color: #444;
+  font-size: 14px;
+}
+
+.card input[type="file"] {
+  border: none;
+  padding: 6px 0;
+  margin: 6px 0;
+}
+
+.card button {
+  width: auto;
+  padding: 8px 16px;
+  margin-top: 6px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: white;
+}
+
+.badge.submitted {
+  background: #f59e0b;
+}
+
+.badge.reviewed {
+  background: #16a34a;
+}

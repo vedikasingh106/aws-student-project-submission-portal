@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body class="dashboard">
+  <div class="topbar">
+    <h1>Faculty Dashboard</h1>
+    <div>
+      <span id="userName"></span>
+      <button id="logoutBtn">Logout</button>
+    </div>
+  </div>
+
+  <div class="content">
+    <h2>Create Assignment</h2>
+    <div class="card">
+      <input type="text" id="title" placeholder="Assignment title">
+      <input type="text" id="description" placeholder="Description">
+      <input type="date" id="dueDate">
+      <button id="createBtn">Create</button>
+      <p id="createMsg"></p>
+    </div>
+
+    <h2>Student Submissions</h2>
+    <div id="submissionList">Loading...</div>
+  </div>
+
+  <script src="faculty.js"></script>
+</body>
+</html>
